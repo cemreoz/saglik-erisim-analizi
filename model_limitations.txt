@@ -1,0 +1,5 @@
+Sınırlılıklar:
+- Etiket 2SFCA'dan türetilmiştir; modeller gerçek saha erişimini ölçmez.
+- OSM tesis verisi eksik/yanlış olabilir.
+- Kuş uçuşu mesafe; yol ağı yok.
+- k-NN yüksek boyutlu, korelasyonlu özelliklerde kararsız olabilir.

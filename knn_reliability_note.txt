@@ -1,0 +1,1 @@
+k-NN, 2SFCA türevi sınıfları ve coğrafi/nüfus özellikleriyle sınırlıdır; yüksek doğruluk iddiası yoktur. Karşılaştırma amaçlıdır.

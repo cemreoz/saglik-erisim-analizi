@@ -1,0 +1,4 @@
+yöntem,metrik,değer,not
+K-Means (k=3),silhouette,0.4231,Kümeleme; sınıflandırma değil
+k-NN (5-fold GroupK),accuracy (ortalama),0.5795,2SFCA türevi etiket
+Decision Tree (5-fold GroupK),accuracy (ortalama),0.6629,2SFCA türevi etiket; açıklanabilir
